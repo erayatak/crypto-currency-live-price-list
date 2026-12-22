@@ -1,5 +1,7 @@
 # Cryptocurrency Live Price List
 
+Check the live verison here: https://erayatak.github.io/crypto-currency-live-price-list/
+
 A lightweight, single-page app that tracks **eight cryptocurrency prices** on Binance. It fetches prices when you open the page and refreshes them **every three seconds** without reloading the page.
 
 ## Supported cryptocurrencies
