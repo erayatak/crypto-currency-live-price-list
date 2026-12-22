@@ -1,12 +1,7 @@
-// 1. Select the HTML element where the price will be displayed
 const priceElement = document.getElementById('btc-price');
-
-// 2. Construct Binance's official public market data URL safely
 const host = 'data-api' + '.binance.vision';
 const path = '/api/v3/ticker/price?symbol=BTCUSDT';
 const fullUrl = 'https://' + host + path;
-
-// 3. Function to fetch and update the Bitcoin price
 async function fetchBitcoinPrice() {
     try {
         const response = await fetch(fullUrl);
@@ -28,7 +23,5 @@ async function fetchBitcoinPrice() {
         priceElement.innerText = 'Error';
     }
 }
-
-// 4. Run immediately on page load and repeat every 3 seconds
 fetchBitcoinPrice();
 setInterval(fetchBitcoinPrice, 3000);
