@@ -24,6 +24,6 @@ body {
     border-top: 1px solid #333;
 }
 
-#btc-price {
+.price {
     color: #f1d603;
 }
